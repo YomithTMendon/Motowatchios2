@@ -24,6 +24,6 @@ jobs:
         run: |
           xcodebuild -project MotoWatchApp.xcodeproj \
                      -scheme MotoWatchApp \
-                     -sdk iphonesimulator \
+                     -destination 'generic/platform=iOS Simulator' \
                      -configuration Debug \
                      CODE_SIGNING_ALLOWED=NO
