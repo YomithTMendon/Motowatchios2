@@ -1,0 +1,14 @@
+name: MotoWatchApp
+options:
+  bundleIdPrefix: com.motowatch
+targets:
+  MotoWatchApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: .
+        excluding:
+          - ".github"
+          - "project.yml"
+          - "README.md"
