@@ -12,3 +12,12 @@ targets:
           - ".github"
           - "project.yml"
           - "README.md"
+    info:
+      path: Info.plist
+      properties:
+        CFBundlePackageType: APPL
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchStoryboardName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
