@@ -1,4 +1,4 @@
-name: Build iOS App
+name: Build Swift Code
 
 on:
   push:
@@ -14,17 +14,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install XcodeGen
-        run: brew install xcodegen
-
-      - name: Generate Xcode Project
-        run: xcodegen generate
-
-      - name: Build App
-        run: |
-          xcodebuild -project MotoWatchApp.xcodeproj \
-                     -scheme MotoWatchApp \
-                     -sdk iphonesimulator \
-                     -configuration Debug \
-                     CODE_SIGNING_ALLOWED=NO \
-                     CODE_SIGNING_REQUIRED=NO
+      - name: Build Swift Code
+        run: swift build -v
