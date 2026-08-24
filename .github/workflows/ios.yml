@@ -26,5 +26,6 @@ jobs:
                      -scheme MotoWatchApp \
                      -sdk iphoneos \
                      -configuration Debug \
+                     GENERATE_INFOPLIST_FILE=YES \
                      CODE_SIGNING_ALLOWED=NO \
                      CODE_SIGNING_REQUIRED=NO
